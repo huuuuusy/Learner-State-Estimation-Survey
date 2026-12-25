@@ -1,0 +1,30 @@
+name: Suggest a work
+description: A paper the survey should consider for its next version
+labels: [suggestion, paper]
+body:
+  - type: input
+    id: reference
+    attributes:
+      label: Reference
+      description: Authors, title, venue, year
+    validations:
+      required: true
+  - type: input
+    id: link
+    attributes:
+      label: DOI or link
+  - type: dropdown
+    id: part
+    attributes:
+      label: Part of the survey
+      options: [Six tasks (Section 2), Cognition (Section 3), Observation (Section 4), Interpretation (Section 5), Evaluation (Section 6), Synthesis (Section 7)]
+  - type: dropdown
+    id: task
+    attributes:
+      label: Task
+      options: [Cognitive diagnosis, Knowledge tracing, Process and multimodal modeling, Adaptive assessment, Diagnosis in tutoring dialogue, Open learner modeling, None]
+  - type: textarea
+    id: why
+    attributes:
+      label: What it shows
+      description: One or two sentences on what the work estimates, from what data, and how the estimate is checked

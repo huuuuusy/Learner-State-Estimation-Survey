@@ -1,0 +1,8 @@
+Comparison,What was measured,What follows,Its limit
+Prediction to policy González-Brenes and Huang (2015); Rollinson and Brunskill (2015),"Alternative skill mappings under AUC and under estimated effort; BKT, PFA, and AFM under one stopping policy",Predictive ranking and policy behavior can diverge,Replayed consequences do not show actual learning
+Mastery and confidence Zhang et al. (2023a); Zhang et al. (2023b),A mastery-oriented metric on predictive datasets; response calibration proxies,"Prediction, mastery ordering, and calibration need not agree",None directly observes mastery
+"Data collection Pelánek, Řihák and Papoušek (2016)","Mastery attrition, random versus adaptive practice, and simulated collection under alternative models",Collection can change parameters and rankings,The size depends on the mechanism
+"Diagnosis to feedback Li et al. (2026a); Reddig, Arora and MacLellan (2025)",Human diagnostic labels; feedback ratings and simulated next responses,Diagnostic information can change feedback,Authentic learning is not measured
+Delivered support Kochmar et al. (2022); Katz et al. (2021),A randomized hint-policy pilot; static versus dynamic classroom learner models,Next-attempt success and shorter completion time are distinct,Neither shows retention
+Dialogue exposure Nye et al. (2018),"Assigned condition, dose, and an external test",A dose association coexists with null assigned-condition gains,Crossover limits attribution
+"Self-regulation support Jones, Bull and Castellano (2018); Jones and Castellano (2018)",A short four-group study and a separate four-week comparison,Adaptive scaffolding exceeded the display alone in the short study,The longer one does not support a between-group gain

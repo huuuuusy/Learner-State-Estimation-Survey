@@ -1,0 +1,11 @@
+item,measure,value,note
+BKT,forecast error (RMSE),.358,mean of five folds
+PFA,forecast error (RMSE),.367,the authors' PFM; mean of five folds
+AFM,forecast error (RMSE),.370,mean of five folds
+BKT,skills given no practice by a stopping policy,31,of about 500 skills
+PFA,skills given no practice by a stopping policy,130,of about 500 skills
+AFM,skills given no practice by a stopping policy,295,of about 500 skills
+guess and slip both at most .5,skills,218,BKT fitted per skill on the same logs; the authors' criterion for meaningful parameters
+guess or slip above .5,skills,283,
+guess and slip both at most .5,correlation of the question counts two stopping rules give (Pearson r),.95,
+guess or slip above .5,correlation of the question counts two stopping rules give (Pearson r),.55,

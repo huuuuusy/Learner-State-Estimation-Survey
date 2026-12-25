@@ -1,0 +1,13 @@
+Group,Work,State estimated,Evidence read,Checked against
+Cognitive diagnosis,Zhang et al. (2023b),concept mastery as a mean with a confidence variance,response logs such as ASSISTments and Junyi,"held-out responses, for accuracy and for calibration"
+Cognitive diagnosis,Tang and Zhan (2021),DINA attribute mastery,"responses to parallel tests, with a Q-matrix",validated instrument and Q-matrix; class-level quasi-experiment with three feedback conditions
+Knowledge tracing,Rollinson and Brunskill (2015),"BKT, PFA, and AFM estimates of mastery or performance",KDD Cup 2010 algebra-tutor logs,prediction error set against the behavior of stopping policies on model-generated responses
+Knowledge tracing,Gervet et al. (2020),knowledge-tracing families,response logs of nine datasets,"student-level cross-validated AUC, RMSE, and calibration"
+Process and multimodal modeling,Fratamico et al. (2017),behavior-derived learner groups,exploratory-environment logs at several granularities,cluster labels and posttests from the same study
+Process and multimodal modeling,Ding et al. (2023),an unknown word during reading,gaze and the text being read,learner click labels; held-out users and documents
+Adaptive assessment,Hsu and Wang (2022),DINA posterior attribute profile,responses of simulated examinees,model-generated true profiles with assigned misclassification costs
+Adaptive assessment,Zhuang et al. (2022),"proficiency re-estimated after each response, with the selection policy learned by reinforcement learning",replayed response logs; simulated examinees,held-out responses; synthetic proficiency under injected guessing and slipping
+Diagnosis in tutoring dialogue,Li et al. (2026a),four-way diagnosis,a long tutoring history,expert-adjudicated labels; rubric scores; a fixed simulated student
+Diagnosis in tutoring dialogue,"Reddig, Arora and MacLellan (2025)",error diagnosis with a BKT skill estimate,the learner's work in the tutor,reconciled human error labels; human ratings; a simulated learner
+Open learner modeling,"Jones, Bull and Castellano (2018)",skill meters shown to the learner,the learner's actions in a touch-screen geography task,randomized four-condition pretest and posttest
+Open learner modeling,"Somyürek, Brusilovsky and Guerra (2020)","displayed mastery, personal or with class comparison","activity in an online practice system for Java and database courses; for the social version, peers' data too",randomized OLM versus open-social comparison; knowledge-monitoring accuracy before and after

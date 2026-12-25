@@ -1,0 +1,13 @@
+Group,Release,Scale,What it records,A check can use,What it cannot show,Items,Taught,Help,Time
+Response and activity logs,ASSISTments 2009–10,"4,217 students; 346,860 logs","Skill-tagged responses, attempts",next response,Errors include help requests,"T, S (note e)",not stated,yes,yes
+Response and activity logs,EdNet,"784,309 students; 131M interactions",Full actions; lectures from KT3,next response,Actions do not identify a state,"L, S",yes,not stated,yes
+Response and activity logs,Junyi 2015 Schmucker et al. (2022),"247,606 students; 25.9M responses",Math practice logs,next response,Partial and full releases differ,"L, S",–,yes,yes
+Response and activity logs,Eedi 2020,"118,971 students; 15.9M answers",Answers with the chosen distractor,"next response, distractor",A distractor is not a unique diagnosis,T,not stated,not stated,yes (note a)
+Response and activity logs,XES3G5M,"18,066 students; 5.5M interactions","Responses, item text, concepts",next response,Repeated rows are not new attempts,T,not stated,not stated,yes (note a)
+Response and activity logs,KDD Cup 2010,"3,310 + 6,043 students; 8.9M + 20.0M training steps",Algebra-tutor step logs,next step,Targets do not validate mastery,"L, S",not stated,yes,yes
+Response and activity logs,OULAD,"32,593 students; 22 module runs",Course activity and assessments,later assessment,Missing activity limits inference,T,yes,–,yes (note a)
+Dialogue corpora and tutoring benchmarks,MathDial,"2,861 dialogues","Teacher–LLM dialogues, move labels",expert labels,Simulated student; no learning,T,yes,yes,–
+Dialogue corpora and tutoring benchmarks,CIMA,"741 exercises; 5,850 responses","Role-played tutoring, action labels",action labels,Too short to show durable learning,T,–,yes,not stated
+Dialogue corpora and tutoring benchmarks,MathTutorBench,7 tasks,Tasks with teacher reference answers,scored tutoring responses,A score is not a learning gain,– (note b),–,–,–
+Dialogue corpora and tutoring benchmarks,BEA 2025,"491 dialogues; 4,023 responses",Tutoring responses rated on mistake handling,ratings of tutoring responses,Label agreement is not an effect,T,not stated,– (note c),not stated
+Open tutoring platform,OATutor,,BKT tutor with optional logging,none built in,Its estimator is not independent,S (note d),not stated,yes,yes

@@ -1,0 +1,8 @@
+# Unreachable from automated checks on 2026-11-29; kept as the survey cites them. Recheck by hand with each new version.
+http://act-r.psy.cmu.edu/
+https://analytrics.org/article/enhancing-learners-autonomy-with-e-portfolios-and-open-learner-models-a-literature-review/
+https://doi.org/10.38140/pie.v34i4.1981
+https://ijcsn.org/IJCSN-2016/5-5/Artificial-Intelligence-Approaches-in-Student-Modeling-Half-Decade-Review-2010-2015.pdf
+# Zenodo DOIs (the journal of these papers deposits there): Zenodo answers slowly and its DOI redirects intermittently
+# return 500 or 502 or time out (2026-12-16), while the records resolve. Recheck by hand with each new version.
+^https://doi\.org/10\.5281/zenodo\.

@@ -1,0 +1,79 @@
+{
+ "figures": {
+  "1": "Summed counts for the six task queries rose more than fifteenfold from 2015 to 2026, fastest after LLMs arrived.",
+  "2": "Seen through one triangle, six tasks with different checks share a gap: questions a and b are asked directly mainly of models that state in advance how knowledge shapes responses.",
+  "3": "Each task pairs a form of the learner state estimate with a decision that it can support.",
+  "4": "Data sources differ in who determines what is observed; in adaptive systems, estimates can guide the generation of further evidence.",
+  "5": "Estimation methods have diversified, while some shared knowledge-tracing benchmarks continue to evaluate only predictions of held-out responses.",
+  "6": "Gains over DKT vary by dataset, adaptive-assessment estimates correlate with outside tests, two LLMs name mistakes in replies more often than expert tutors, and trial effects range from harm to gain.",
+  "7": "Usual checks examine models, estimates, tutoring responses, or outcomes; direct checks of questions a and b mainly concern models that specify in advance how knowledge shapes responses."
+ },
+ "figure_refs": {
+  "7": [
+   [
+    14,
+    "beckChangIdentifiability"
+   ],
+   [
+    24,
+    "cenLFA"
+   ],
+   [
+    51,
+    "doroudiIdentifiability"
+   ],
+   [
+    67,
+    "glasCalibration"
+   ],
+   [
+    158,
+    "rollinson2015"
+   ],
+   [
+    160,
+    "ruppTemplinQ"
+   ]
+  ]
+ },
+ "sections": {
+  "1": "Introduction",
+  "1.1": "Relation to existing surveys",
+  "1.2": "Scope and literature collection",
+  "2": "Six Tasks: From Estimation to Educational Decisions",
+  "2.1": "Cognitive diagnosis: estimating skill mastery",
+  "2.2": "Knowledge tracing: modeling knowledge over time",
+  "2.3": "Process and multimodal modeling: evidence beyond final answers",
+  "2.4": "Adaptive assessment: selecting evidence to refine estimates",
+  "2.5": "Diagnosis in tutoring dialogue: expressing and using estimates in language",
+  "2.6": "Open learner modeling: making estimates open to human inspection",
+  "3": "Cognition: Defining the Learner State",
+  "3.1": "Cognitive foundations of learner state estimation",
+  "3.2": "Evidence for learner state estimates",
+  "4": "Observation: How Evidence Is Generated",
+  "4.1": "Evidence generation in the tutoring loop",
+  "4.2": "System actions and conditions of observation",
+  "4.3": "Evidence from tests, logs, simulations, and dialogue",
+  "4.4": "Evidence from deployed educational systems",
+  "5": "Interpretation: From Evidence to Learner State Estimates",
+  "5.1": "Prespecified models of learner states and responses",
+  "5.2": "Data-driven approaches to estimation and selection",
+  "5.3": "Language-based diagnosis",
+  "5.4": "Human judgment and interpretation",
+  "5.5": "Evidential requirements across inference approaches",
+  "6": "Evaluation: Evidence for Learner State Estimation",
+  "6.1": "Evaluation targets and empirical evidence",
+  "6.1.1": "Evaluating models and learner state estimates",
+  "6.1.2": "Evaluating tutoring responses and diagnoses",
+  "6.1.3": "Evaluating educational outcomes",
+  "6.2": "Comparing human and AI judgments",
+  "7": "Synthesis: Connecting Evidence and Learner State Claims",
+  "7.1": "Integrating evidence across the assessment triangle",
+  "7.2": "Learner state estimation in adaptive interactions",
+  "7.2.1": "Item selection and the availability of evidence",
+  "7.2.2": "Knowledge change and estimate revision",
+  "7.2.3": "Assistance and the interpretation of performance",
+  "7.3": "A research agenda for learner state estimation",
+  "8": "Conclusion"
+ }
+}

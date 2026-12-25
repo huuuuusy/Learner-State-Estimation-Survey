@@ -1,0 +1,983 @@
+{
+ "tab:surveys": {
+  "title": "The closest existing surveys cover individual tasks or broader aspects of learner modeling; none compares the six tasks on both the triangle's elements and evaluation.",
+  "note": "Cells pool the surveys in a row; the last row says what this survey adds.",
+  "columns": [
+   "Surveys",
+   "Cognition: what is estimated",
+   "Observation: from what evidence",
+   "Interpretation: by what inference",
+   "Evaluation: how it is checked"
+  ],
+  "rows": [
+   {
+    "group": "",
+    "cells": [
+     "Knowledge tracing: {{cite:ktSurvey}}; {{cite:shenKTSurvey}}; {{cite:liuDLKTReview}}",
+     "Knowledge that changes over time",
+     "Practice datasets; hinted interactions removed in {{cite:ktSurvey}}",
+     "Models by architecture",
+     "Reported AUC (Section 6.1.1) in {{cite:ktSurvey}}, with literature to 2021; re-evaluation under one protocol in {{cite:liuDLKTReview}}; no performance compared in {{cite:shenKTSurvey}}"
+    ]
+   },
+   {
+    "group": "",
+    "cells": [
+     "Testing and diagnosis: {{cite:zhuangCATSurvey}}; {{cite:wangCDSurvey}}",
+     "Ability, assumed fixed during the test; skill mastery",
+     "Item banks and selection algorithms",
+     "Measurement models",
+     "Simulated ability, model fit, or held-out responses"
+    ]
+   },
+   {
+    "group": "",
+    "cells": [
+     "LLMs and tutoring: {{cite:study125}}; {{cite:adakTutoringLoop}} (both preprints)",
+     "Knowledge state, or the tutor's estimate of it",
+     "Practice data and tutoring dialogue",
+     "Three uses of language models in knowledge tracing; learner-state inference in tutors",
+     "Evidence along the stages of the LLM tutoring loop"
+    ]
+   },
+   {
+    "group": "",
+    "cells": [
+     "Process and multimodal: {{cite:mu2020multimodal}}; {{cite:giannakos2023role}}",
+     "Indicators such as engagement and cognitive load, linked to learning theories",
+     "Types of data, from logs to physiological signals",
+     "Fusion of data types",
+     "Labels from people, self-report, or machines; modalities checked against one another"
+    ]
+   },
+   {
+    "group": "",
+    "cells": [
+     "Learner models and display: {{cite:study153}}; {{cite:study123}}",
+     "Components of learner models",
+     "Data that fill the model",
+     "How models are updated; open learner models by learner agency",
+     "Effects on self-regulated learning, not the accuracy of the displayed state, in {{cite:study123}}"
+    ]
+   },
+   {
+    "group": "",
+    "cells": [
+     "Evaluation: {{cite:pelanekDetails}}; {{cite:kaserSimulated}}; {{cite:bgLayeredEvaluation}}",
+     "",
+     "",
+     "",
+     "Evaluation only: predictive comparisons fragile to splitting and averaging; no validity evidence in almost half of simulator studies; adaptive systems evaluated layer by layer"
+    ]
+   },
+   {
+    "group": "",
+    "cells": [
+     "This survey: all six tasks, compared part by part",
+     "Forms of state set against findings on learning; states that change with teaching",
+     "Help, teaching, and item selection as conditions of each response",
+     "Prespecified and learned models; language-based diagnosis and human judgment",
+     "Where each check attaches and what it can support; whether the diagnosis and the displayed estimate are checked, not only the tutoring response or the forecast"
+    ]
+   }
+  ],
+  "number": "1",
+  "file": "table1-existing-surveys"
+ },
+ "tab:families": {
+  "title": "The six tasks differ in what they estimate, what evidence they use, and how they draw inferences.",
+  "note": "Icons and colors follow Figures 2 and 3. Symbols are those of Equation 1. Section numbers in the inference column refer to Section 5; Figure 7 gives the usual checks of each task.",
+  "columns": [
+   "Research task",
+   "State representation zᵤ",
+   "Observational evidence oᵤ",
+   "Inference methods f",
+   "Educational decisions aᵤ and human involvement"
+  ],
+  "rows": [
+   {
+    "group": "",
+    "cells": [
+     "Cognitive diagnosis (2.1)",
+     "Mastered attributes, fixed during a test",
+     "Fixed tests with a Q-matrix; sometimes tutor logs",
+     "DINA, G-DINA (5.1); NeuralCD, RCD (5.2)",
+     "A report; teachers and learners, once reported"
+    ]
+   },
+   {
+    "group": "",
+    "cells": [
+     "Knowledge tracing (2.2)",
+     "Knowledge of each skill, changing with practice",
+     "Tutor logs: items chosen by a tutor, teacher, or learner; help often on offer",
+     "BKT, AFM, PFA, FAST (5.1); DKT, attention models, LBKT (5.2)",
+     "Whether to continue a skill, the next item; no person in between"
+    ]
+   },
+   {
+    "group": "",
+    "cells": [
+     "Process, multimodal (2.3)",
+     "A strategy, difficulty, or need for support",
+     "Clickstreams, gaze, facial video, step traces",
+     "Detectors, classifiers, clustering (5.2)",
+     "Help proposed for a teacher or a later system, or delivered by earlier detectors; labels usually from coders"
+    ]
+   },
+   {
+    "group": "",
+    "cells": [
+     "Adaptive assessment (2.4)",
+     "An ability or attribute profile, fixed during the test",
+     "Item banks, simulated examinees, replayed logs",
+     "IRT, knowledge spaces (5.1); learned selectors, for items rather than estimates (5.2)",
+     "The next item and when to stop; experts set the bank"
+    ]
+   },
+   {
+    "group": "",
+    "cells": [
+     "Diagnosis in tutoring dialogue (2.5)",
+     "A misconception or impasse, in words",
+     "Dialogue with help in view",
+     "Prompted or fine-tuned LLMs, some with a note (5.3)",
+     "The next problem, an explanation, a hint; no person reviews the diagnosis first"
+    ]
+   },
+   {
+    "group": "",
+    "cells": [
+     "Open learner modeling (2.6)",
+     "An underlying model's estimate, shown",
+     "That model's data; in some systems, learners' input",
+     "BKT, constraint-based models (5.1)",
+     "What learners and teachers do on reading it; some let learners contest it"
+    ]
+   }
+  ],
+  "number": "2",
+  "file": "table2-six-tasks"
+ },
+ "tab:cognition": {
+  "title": "Most of the seven findings have informed learner models, largely outside the standard formulations of BKT, DINA, and DKT.",
+  "note": "See Section 3.1.",
+  "columns": [
+   "Cognitive findings",
+   "Computational representations",
+   "Empirical findings and open questions"
+  ],
+  "rows": [
+   {
+    "group": "",
+    "cells": [
+     "Knowledge components {{cite:koedingerKLI}}",
+     "Q-matrix and DINA {{cite:tatsuokaRuleSpace,junkerDINA}}; AFM {{cite:cenLFA}}; BKT {{cite:bgBKT}}; neural cognitive diagnosis {{cite:wangNeuralCD}}; data-driven refinement of knowledge components {{cite:koedingerClosingLoop}}",
+     "Performance across varied tasks can reveal whether a knowledge component has been defined at an inappropriate level of generality {{cite:koedingerKLI}}. DINA and BKT have no explicit variable representing the breadth of knowledge application."
+    ]
+   },
+   {
+    "group": "",
+    "cells": [
+     "Misconceptions {{cite:smithMisconceptions}}",
+     "Bug models {{cite:brownBurtonBuggy}}; rule-space models {{cite:tatsuokaRuleSpace}}; LLM diagnoses from dialogue (preprint) {{cite:cohnAgreement}}; option tracing {{cite:liOptionTracing}}",
+     "Bug models and rule-space models assume consistent application of an incorrect rule and treat errors that do not conform to the rule as slips {{cite:brownBurtonBuggy,tatsuokaRuleSpace}}. LLM diagnoses exhibit greater agreement with one another than with human raters {{cite:cohnAgreement}}."
+    ]
+   },
+   {
+    "group": "",
+    "cells": [
+     "Learning versus performance {{cite:bgLearningPerformance}}",
+     "Latent mastery with guessing and slipping {{cite:bgBKT,bakerContextual}}; moment-by-moment learning models {{cite:bakerMoment}}; a transfer detector {{cite:bakerTransfer}}",
+     "Guess and slip parameters account for variability in responses but do not establish whether successful performance persists. Models are commonly compared through subsequent response prediction {{cite:gervetKT}}, while some studies use later tests (Section 6.1.1)."
+    ]
+   },
+   {
+    "group": "",
+    "cells": [
+     "Forgetting and spacing {{cite:cepedaSpacing}}",
+     "Half-life regression {{cite:settlesHLR}}; an ACT-R activation model {{cite:pavlikAndersonSpacing}}; knowledge tracing with individual forgetting rates {{cite:study030}}",
+     "Both memory models were developed for vocabulary learning {{cite:settlesHLR,pavlikAndersonSpacing}}. Standard BKT does not include a forgetting parameter {{cite:bakerContextual}}."
+    ]
+   },
+   {
+    "group": "",
+    "cells": [
+     "Zone of proximal development, dynamic assessment {{cite:vygotskyMind,lantolfDA,grigorenkoDynamic}}",
+     "Actual and mediated scores {{cite:poehnerComputerizedDA}}; assistance as evidence {{cite:fengTutorsAssesses,fengAssistance}}; help as an input to knowledge tracing {{cite:beckHelp,gonzalezFAST,xuLBKT}}",
+     "Models that incorporate help can distinguish its effect on learning from its effect on answering correctly {{cite:beckHelp,gonzalezFAST}}, but report a single mastery estimate rather than the two scores of dynamic assessment. Determining when to provide or withhold assistance remains an open problem {{cite:koedingerAssistance}}."
+    ]
+   },
+   {
+    "group": "",
+    "cells": [
+     "Metacognition and self-regulation {{cite:bgSelfRegulation,knowledgeMonitoring}}",
+     "Open learner models {{cite:bgOpenLearner,costaNegotiation}}; a model of help-seeking behavior {{cite:alevenHelpSeeking}}; confidence incorporated into knowledge tracing and examined in simulation {{cite:yanZPDKT}}",
+     "BKT, DKT, and DINA have no explicit self-assessment variable. Over a semester, absolute monitoring accuracy improved in both groups, whereas relative monitoring accuracy improved only in the open social learner model group {{cite:knowledgeMonitoring}}. Feedback on help-seeking behavior produced no detectable gain in domain learning {{cite:alevenHelp}}."
+    ]
+   },
+   {
+    "group": "",
+    "cells": [
+     "Argumentation, divergent thinking {{cite:osborneArgumentation,ocsaiDivergent}}",
+     "Automated scoring of written argumentation {{cite:wilsonArgumentation}} and divergent thinking {{cite:ocsaiDivergent}}; tracing of scientific inquiry, a related skill, with BKT {{cite:saoPedroInquiry}}",
+     "Scoring models assess individual responses. The models listed here do not trace the development of argumentation or divergent thinking over time."
+    ]
+   }
+  ],
+  "number": "3",
+  "file": "table3-learning-research-findings"
+ },
+ "tab:traditions": {
+  "title": "Existing traditions address observation selection, knowledge change, and assistance, mostly for actions fixed in advance or recorded.",
+  "note": "Squares mark the actions emphasized in this comparison, with the sections that discuss them.",
+  "columns": [
+   "Tradition",
+   "Existing foundations",
+   "Relevant actions aᵤ: Pick (7.2.1)",
+   "Relevant actions aᵤ: Teach (7.2.2)",
+   "Relevant actions aᵤ: Help (7.2.3)",
+   "Conditions and open questions once the system acts"
+  ],
+  "rows": [
+   {
+    "group": "",
+    "cells": [
+     "Missing data and off-policy evaluation {{cite:rubinMissing,ueharaOPE}}",
+     "Account for observation selection under specified assumptions; evaluate alternative policies using logged interactions",
+     "■",
+     "",
+     "",
+     "Need a correct model, a record of what drove each decision, and coverage of the actions under evaluation"
+    ]
+   },
+   {
+    "group": "",
+    "cells": [
+     "Q-matrix validation and identifiability {{cite:delaTorreQ,chenQmatrix,xuIdentifiability}}",
+     "Examine whether responses support the Q-matrix and whether it and the item parameters are identified",
+     "■",
+     "",
+     "",
+     "Fit is assessed on collected responses, which an adaptive policy may have chosen"
+    ]
+   },
+   {
+    "group": "",
+    "cells": [
+     "Longitudinal diagnostic models {{cite:madisonGrowth,madisonIntervention}}",
+     "Model transitions in mastery profiles between measurement occasions and examine intervention effects",
+     "",
+     "■",
+     "",
+     "Occasions are set outside the system; its revisions of its estimates are not examined"
+    ]
+   },
+   {
+    "group": "",
+    "cells": [
+     "Forgetting and spacing models {{cite:settlesHLR}}",
+     "Model memory decay and evaluate predicted recall after a delay, including in large-scale applications",
+     "",
+     "■",
+     "",
+     "Delayed recall separates durable from momentary performance, but is scored as prediction"
+    ]
+   },
+   {
+    "group": "",
+    "cells": [
+     "Person-fit statistics {{cite:meijerPersonFit}}",
+     "Identify individual response patterns that depart from model expectations",
+     "",
+     "■",
+     "■",
+     "Detection depends on test length, and tutoring sequences for each skill are often short"
+    ]
+   },
+   {
+    "group": "",
+    "cells": [
+     "Evaluations of tutoring systems {{cite:bgTutoring,kulikITS}}",
+     "Compare learning gains against control conditions, with effects differing between locally developed and standardized tests",
+     "",
+     "■",
+     "■",
+     "They assess the tutoring and its help, not the estimate behind it"
+    ]
+   },
+   {
+    "group": "",
+    "cells": [
+     "Dynamic and assistance-based assessment {{cite:grigorenkoDynamic,fengAssistance}}",
+     "Infer learning potential from responses to graduated help and treat recorded assistance as evidence",
+     "",
+     "■",
+     "■",
+     "Reading an assisted response requires a record of the assistance and its conditions"
+    ]
+   },
+   {
+    "group": "",
+    "cells": [
+     "Validity arguments and evidence-centered design {{cite:messickValidity,bgKane,bgECD,aeraStandards}}",
+     "Connect knowledge claims to tasks and evidence and examine competing interpretations",
+     "■",
+     "■",
+     "■",
+     "The current estimate can choose the next task {{cite:almondFourProcess}}; what unchosen tasks would show is not examined"
+    ]
+   }
+  ],
+  "number": "4",
+  "file": "table4-traditions"
+ },
+ "tab:record": {
+  "title": "Examining a learner state estimate calls for a stated knowledge claim, recorded observational conditions, and an inference open to empirical checks.",
+  "note": "From Sections 3–7; symbols: Equation 1.",
+  "columns": [
+   "Part",
+   "What to specify or retain",
+   "What can be examined",
+   "Open questions"
+  ],
+  "rows": [
+   {
+    "group": "",
+    "cells": [
+     "Cognition zᵤ",
+     "The knowledge content, level of detail, time, and conditions of application, such as success on a new problem, after a delay, or without assistance",
+     "Whether transfer, retention, and unassisted performance support the intended claim; whether tasks distinguish competing interpretations",
+     "At what level of detail knowledge is stable and across which contexts it can be applied"
+    ]
+   },
+   {
+    "group": "",
+    "cells": [
+     "Observation oᵤ",
+     "Task selection, responses, attempts, timing, instruction, and assistance; suitable references, neither selected on an estimate of the learner nor used to fit or update the one examined",
+     "Under what conditions observations were generated; whether evidence not used by the estimator supports the intended interpretation",
+     "How limited observations can distinguish guessing, knowledge, and performance under assistance"
+    ]
+   },
+   {
+    "group": "",
+    "cells": [
+     "Interpretation f",
+     "The intended meaning of estimates, inferential assumptions, and the use of recorded interaction conditions",
+     "Whether models and estimates retain their intended properties",
+     "How to state intended meanings for learned representations and written diagnoses"
+    ]
+   },
+   {
+    "group": "",
+    "cells": [
+     "Across adaptive interactions (Section 7.3, direction 4)",
+     "link each estimate bᵤ to its time, intervening actions aᵤ, and later observations oᵤ₊₁; how to separate changes in knowledge (zᵤ → zᵤ₊₁) from corrections to earlier estimates remains open.",
+     "",
+     ""
+    ]
+   }
+  ],
+  "number": "5",
+  "file": "table5-what-examining-an-estimate-needs"
+ },
+ "tab:datasets": {
+  "title": "Logs mostly support a next-response check and dialogue corpora a label or rating check; few releases record whether teaching came between responses.",
+  "note": "Entries follow each release's documentation; the last four columns are the conditions of a response. Items: who chose them (S, the system; T, a teacher, the course, or the release's designers; L, the learner). Taught, help, time: yes recorded ($^a$dates, days, or start times only); – not recorded; n.s. not stated. $^b$No learner logs; $^c$help rated, not logged; $^d$by default; $^e$the teacher assigns a problem set, and the system orders its problems at random and stops after three correct in a row. Scale as reported; the companion repository describes each release.",
+  "columns": [
+   "Release",
+   "Scale",
+   "What it records",
+   "A check can use",
+   "What it cannot show",
+   "Items",
+   "Taught",
+   "Help",
+   "Time"
+  ],
+  "rows": [
+   {
+    "group": "Response and activity logs",
+    "cells": [
+     "ASSISTments 2009–10",
+     "4,217 students; 346,860 logs",
+     "Skill-tagged responses, attempts",
+     "next response",
+     "Errors include help requests",
+     "T, S (note e)",
+     "not stated",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "group": "Response and activity logs",
+    "cells": [
+     "EdNet",
+     "784,309 students; 131M interactions",
+     "Full actions; lectures from KT3",
+     "next response",
+     "Actions do not identify a state",
+     "L, S",
+     "yes",
+     "not stated",
+     "yes"
+    ]
+   },
+   {
+    "group": "Response and activity logs",
+    "cells": [
+     "Junyi 2015 {{cite:schmuckerOnline}}",
+     "247,606 students; 25.9M responses",
+     "Math practice logs",
+     "next response",
+     "Partial and full releases differ",
+     "L, S",
+     "–",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "group": "Response and activity logs",
+    "cells": [
+     "Eedi 2020",
+     "118,971 students; 15.9M answers",
+     "Answers with the chosen distractor",
+     "next response, distractor",
+     "A distractor is not a unique diagnosis",
+     "T",
+     "not stated",
+     "not stated",
+     "yes (note a)"
+    ]
+   },
+   {
+    "group": "Response and activity logs",
+    "cells": [
+     "XES3G5M",
+     "18,066 students; 5.5M interactions",
+     "Responses, item text, concepts",
+     "next response",
+     "Repeated rows are not new attempts",
+     "T",
+     "not stated",
+     "not stated",
+     "yes (note a)"
+    ]
+   },
+   {
+    "group": "Response and activity logs",
+    "cells": [
+     "KDD Cup 2010",
+     "3,310 + 6,043 students; 8.9M + 20.0M training steps",
+     "Algebra-tutor step logs",
+     "next step",
+     "Targets do not validate mastery",
+     "L, S",
+     "not stated",
+     "yes",
+     "yes"
+    ]
+   },
+   {
+    "group": "Response and activity logs",
+    "cells": [
+     "OULAD",
+     "32,593 students; 22 module runs",
+     "Course activity and assessments",
+     "later assessment",
+     "Missing activity limits inference",
+     "T",
+     "yes",
+     "–",
+     "yes (note a)"
+    ]
+   },
+   {
+    "group": "Dialogue corpora and tutoring benchmarks",
+    "cells": [
+     "MathDial",
+     "2,861 dialogues",
+     "Teacher–LLM dialogues, move labels",
+     "expert labels",
+     "Simulated student; no learning",
+     "T",
+     "yes",
+     "yes",
+     "–"
+    ]
+   },
+   {
+    "group": "Dialogue corpora and tutoring benchmarks",
+    "cells": [
+     "CIMA",
+     "741 exercises; 5,850 responses",
+     "Role-played tutoring, action labels",
+     "action labels",
+     "Too short to show durable learning",
+     "T",
+     "–",
+     "yes",
+     "not stated"
+    ]
+   },
+   {
+    "group": "Dialogue corpora and tutoring benchmarks",
+    "cells": [
+     "MathTutorBench",
+     "7 tasks",
+     "Tasks with teacher reference answers",
+     "scored tutoring responses",
+     "A score is not a learning gain",
+     "– (note b)",
+     "–",
+     "–",
+     "–"
+    ]
+   },
+   {
+    "group": "Dialogue corpora and tutoring benchmarks",
+    "cells": [
+     "BEA 2025",
+     "491 dialogues; 4,023 responses",
+     "Tutoring responses rated on mistake handling",
+     "ratings of tutoring responses",
+     "Label agreement is not an effect",
+     "T",
+     "not stated",
+     "– (note c)",
+     "not stated"
+    ]
+   },
+   {
+    "group": "Open tutoring platform",
+    "cells": [
+     "OATutor",
+     "",
+     "BKT tutor with optional logging",
+     "none built in",
+     "Its estimator is not independent",
+     "S (note d)",
+     "not stated",
+     "yes",
+     "yes"
+    ]
+   }
+  ],
+  "number": "",
+  "file": "table-core-releases"
+ },
+ "tab:reviews": {
+  "title": "Reviews and conceptual or proposal papers cited as background, by topic.",
+  "note": "They are not among the works of Table tab:map. Topics were assigned from titles for navigation only. Reviews are secondary sources; conceptual and proposal papers report no executed evaluation.",
+  "columns": [
+   "Topic",
+   "Reviews",
+   "Conceptual or proposal"
+  ],
+  "rows": [
+   {
+    "group": "",
+    "cells": [
+     "Knowledge tracing",
+     "{{cite:study012,ktSurvey,study125,study173,study040,study028}}",
+     "{{cite:study110,study039}}"
+    ]
+   },
+   {
+    "group": "",
+    "cells": [
+     "Adaptive testing and assessment",
+     "{{cite:stanjaFormative,study121,study152,study168,study020,study126,study035,study128}}",
+     "{{cite:study085,study016,study111,study164,study007,study118}}"
+    ]
+   },
+   {
+    "group": "",
+    "cells": [
+     "Open learner modeling",
+     "{{cite:study120,study095,study123}}",
+     "{{cite:smili}}"
+    ]
+   },
+   {
+    "group": "",
+    "cells": [
+     "Multimodal and process analytics",
+     "{{cite:study143}}",
+     "{{cite:study022}}"
+    ]
+   },
+   {
+    "group": "",
+    "cells": [
+     "Language models, tutoring, and simulation",
+     "{{cite:study026,study041}}",
+     "{{cite:study006,validSimulation}}"
+    ]
+   },
+   {
+    "group": "",
+    "cells": [
+     "Learner modeling and AI in education, general",
+     "{{cite:study140,study151,study015,study003,study153}}",
+     "–"
+    ]
+   }
+  ],
+  "number": "",
+  "file": "table-background-reviews"
+ },
+ "tab:methods": {
+  "title": "Representative systems of the six tasks.",
+  "note": "Entries are condensed from the studies and describe what each evaluated, not what its method could do; the selection is illustrative, not a ranking. Squares give the task colors of the figures.",
+  "columns": [
+   "Work",
+   "State estimated",
+   "Evidence read",
+   "Checked against"
+  ],
+  "rows": [
+   {
+    "group": "Cognitive diagnosis",
+    "cells": [
+     "{{cite:relicd}}",
+     "concept mastery as a mean with a confidence variance",
+     "response logs such as ASSISTments and Junyi",
+     "held-out responses, for accuracy and for calibration"
+    ]
+   },
+   {
+    "group": "Cognitive diagnosis",
+    "cells": [
+     "{{cite:study053}}",
+     "DINA attribute mastery",
+     "responses to parallel tests, with a Q-matrix",
+     "validated instrument and Q-matrix; class-level quasi-experiment with three feedback conditions"
+    ]
+   },
+   {
+    "group": "Knowledge tracing",
+    "cells": [
+     "{{cite:rollinson2015}}",
+     "BKT, PFA, and AFM estimates of mastery or performance",
+     "KDD Cup 2010 algebra-tutor logs",
+     "prediction error set against the behavior of stopping policies on model-generated responses"
+    ]
+   },
+   {
+    "group": "Knowledge tracing",
+    "cells": [
+     "{{cite:gervetKT}}",
+     "knowledge-tracing families",
+     "response logs of nine datasets",
+     "student-level cross-validated AUC, RMSE, and calibration"
+    ]
+   },
+   {
+    "group": "Process and multimodal modeling",
+    "cells": [
+     "{{cite:granularity}}",
+     "behavior-derived learner groups",
+     "exploratory-environment logs at several granularities",
+     "cluster labels and posttests from the same study"
+    ]
+   },
+   {
+    "group": "Process and multimodal modeling",
+    "cells": [
+     "{{cite:study051}}",
+     "an unknown word during reading",
+     "gaze and the text being read",
+     "learner click labels; held-out users and documents"
+    ]
+   },
+   {
+    "group": "Adaptive assessment",
+    "cells": [
+     "{{cite:study064}}",
+     "DINA posterior attribute profile",
+     "responses of simulated examinees",
+     "model-generated true profiles with assigned misclassification costs"
+    ]
+   },
+   {
+    "group": "Adaptive assessment",
+    "cells": [
+     "{{cite:zhuang2022}}",
+     "proficiency re-estimated after each response, with the selection policy learned by reinforcement learning",
+     "replayed response logs; simulated examinees",
+     "held-out responses; synthetic proficiency under injected guessing and slipping"
+    ]
+   },
+   {
+    "group": "Diagnosis in tutoring dialogue",
+    "cells": [
+     "{{cite:longTutor}}",
+     "four-way diagnosis",
+     "a long tutoring history",
+     "expert-adjudicated labels; rubric scores; a fixed simulated student"
+    ]
+   },
+   {
+    "group": "Diagnosis in tutoring dialogue",
+    "cells": [
+     "{{cite:study062}}",
+     "error diagnosis with a BKT skill estimate",
+     "the learner's work in the tutor",
+     "reconciled human error labels; human ratings; a simulated learner"
+    ]
+   },
+   {
+    "group": "Open learner modeling",
+    "cells": [
+     "{{cite:robotShort}}",
+     "skill meters shown to the learner",
+     "the learner's actions in a touch-screen geography task",
+     "randomized four-condition pretest and posttest"
+    ]
+   },
+   {
+    "group": "Open learner modeling",
+    "cells": [
+     "{{cite:knowledgeMonitoring}}",
+     "displayed mastery, personal or with class comparison",
+     "activity in an online practice system for Java and database courses; for the social version, peers' data too",
+     "randomized OLM versus open-social comparison; knowledge-monitoring accuracy before and after"
+    ]
+   }
+  ],
+  "number": "",
+  "file": "table-representative-systems"
+ },
+ "tab:comparisons": {
+  "title": "Selected comparisons.",
+  "note": "What was measured, what follows, and its limit. The rows are examples; samples belong to the individual studies. The next repository table gives further comparisons.",
+  "columns": [
+   "Comparison",
+   "What was measured",
+   "What follows",
+   "Its limit"
+  ],
+  "rows": [
+   {
+    "group": "",
+    "cells": [
+     "Prediction to policy {{cite:leopard2015,rollinson2015}}",
+     "Alternative skill mappings under AUC and under estimated effort; BKT, PFA, and AFM under one stopping policy",
+     "Predictive ranking and policy behavior can diverge",
+     "Replayed consequences do not show actual learning"
+    ]
+   },
+   {
+    "group": "",
+    "cells": [
+     "Mastery and confidence {{cite:cmkt,relicd}}",
+     "A mastery-oriented metric on predictive datasets; response calibration proxies",
+     "Prediction, mastery ordering, and calibration need not agree",
+     "None directly observes mastery"
+    ]
+   },
+   {
+    "group": "",
+    "cells": [
+     "Data collection {{cite:pelanekData2016}}",
+     "Mastery attrition, random versus adaptive practice, and simulated collection under alternative models",
+     "Collection can change parameters and rankings",
+     "The size depends on the mechanism"
+    ]
+   },
+   {
+    "group": "",
+    "cells": [
+     "Diagnosis to feedback {{cite:longTutor,study062}}",
+     "Human diagnostic labels; feedback ratings and simulated next responses",
+     "Diagnostic information can change feedback",
+     "Authentic learning is not measured"
+    ]
+   },
+   {
+    "group": "",
+    "cells": [
+     "Delivered support {{cite:study043,study054}}",
+     "A randomized hint-policy pilot; static versus dynamic classroom learner models",
+     "Next-attempt success and shorter completion time are distinct",
+     "Neither shows retention"
+    ]
+   },
+   {
+    "group": "",
+    "cells": [
+     "Dialogue exposure {{cite:nye2018}}",
+     "Assigned condition, dose, and an external test",
+     "A dose association coexists with null assigned-condition gains",
+     "Crossover limits attribution"
+    ]
+   },
+   {
+    "group": "",
+    "cells": [
+     "Self-regulation support {{cite:robotShort,robotLong}}",
+     "A short four-group study and a separate four-week comparison",
+     "Adaptive scaffolding exceeded the display alone in the short study",
+     "The longer one does not support a between-group gain"
+    ]
+   }
+  ],
+  "number": "",
+  "file": "table-selected-comparisons"
+ },
+ "tab:comparisons2": {
+  "title": "Further comparisons: references, consequences, and limits of inference.",
+  "note": "Samples for further comparisons and for two rows of the selected comparisons (prediction to policy, data collection). These are selected examples; samples belong to their individual studies and must not be added across rows.",
+  "columns": [
+   "Comparison",
+   "Sample",
+   "What it supports and its limits"
+  ],
+  "rows": [
+   {
+    "group": "",
+    "cells": [
+     "Gaze and reading {{cite:study051,study047}}",
+     "GazeReader: 12 ESL readers; a separate video-learning study: 18 learners; individualized unknown-word clicks versus engagement reports and test answers.",
+     "Cross-user/document transfer and outcome associations address different targets; proposed assistance is not an observed effect."
+    ]
+   },
+   {
+    "group": "",
+    "cells": [
+     "Prediction to policy {{cite:leopard2015,rollinson2015}}",
+     "Leopard: alternative knowledge-component mappings under AUC versus estimated effort/outcome; policy study: BKT/PFA/AFM; 505 skills reported in the dataset, but subgroup counts sum to 501, leaving the policy denominator unresolved.",
+     "Predictive ranking and policy behavior can diverge; replayed or model-generated consequences do not identify actual learning or cognitive truth."
+    ]
+   },
+   {
+    "group": "",
+    "cells": [
+     "Adaptive selection {{cite:study064,study071}}",
+     "Assigned misclassification costs and generated states versus real-data remaining-response prediction.",
+     "Risk-sensitive selection can change priorities; QP-RL does not establish a significant real-data advantage over random."
+    ]
+   },
+   {
+    "group": "",
+    "cells": [
+     "Longitudinal feedback {{cite:study053,study093}}",
+     "276 pupils in intact classes; separately, three classes of 37/37/34 in scheduling conditions.",
+     "Later performance and practice are more direct consequences, but class/condition confounding and internal state references remain."
+    ]
+   },
+   {
+    "group": "",
+    "cells": [
+     "Use and feasibility {{cite:surgicalCAT,study094}}",
+     "Surgical assessment: 116 volunteers and 31 nonparticipants; CalcTutor: separate 15-person usability pilot.",
+     "Participation association and usability are different outcomes; neither establishes diagnostic causality. CalcTutor was co-authored by three review authors (Section 1.2)."
+    ]
+   },
+   {
+    "group": "",
+    "cells": [
+     "Validity of simulated students {{cite:imperfectStudents,selectiveRevision,validSimulation}}",
+     "Specified skill profiles; targeted versus misaligned feedback; conceptual validity conditions.",
+     "State control, selective answer change, and human-learning realism are separate validation questions."
+    ]
+   },
+   {
+    "group": "",
+    "cells": [
+     "Adaptive data collection {{cite:pelanekData2016}}",
+     "Mastery attrition (which shifts fitted parameters and their interpretation), random-versus-adaptive geography practice, and simulated collection driven by alternative models, including ones with erroneous item–skill mappings.",
+     "Collection policy can change parameters and rankings; the magnitude is mechanism-specific and does not invalidate every historical dataset."
+    ]
+   }
+  ],
+  "number": "",
+  "file": "table-further-comparisons"
+ },
+ "tab:checkexamples": {
+  "title": "Examples of the usual checks and of direct checks of questions a, b, and c.",
+  "note": "The kinds are those of Figure 7; the examples are among the works reviewed or the background cited in Sections 6.1 and 7.1. Under question c the works test models of assistance by prediction, which does not show that the inference accounts for the conditions.",
+  "columns": [
+   "Kind of check",
+   "Examples"
+  ],
+  "rows": [
+   {
+    "group": "",
+    "cells": [
+     "Next response",
+     "{{cite:gervetKT,cmkt,relicd,sinkt,study174,xiaoAlignKT,zhangUTCKT,zhuang2022,study075,study090,fengCBOBCAT,study071}}"
+    ]
+   },
+   {
+    "group": "",
+    "cells": [
+     "Fit",
+     "{{cite:cenLFA,koedingerClosingLoop,lopesQmatrixLLM}}"
+    ]
+   },
+   {
+    "group": "",
+    "cells": [
+     "Expert judgment",
+     "{{cite:mangiliRubricBN,study067,study033,longTutor,study062,logicFeedback,study147}}"
+    ]
+   },
+   {
+    "group": "",
+    "cells": [
+     "Simulated truth",
+     "{{cite:study107,study166,sunRTACoverage,sorrelModelSelection,study142,imperfectStudents,study141,study064,study129,study071,zhuang2022}}"
+    ]
+   },
+   {
+    "group": "",
+    "cells": [
+     "Outside test",
+     "{{cite:bgBKT,scruggsDKT,study036,study069}}"
+    ]
+   },
+   {
+    "group": "",
+    "cells": [
+     "Rating",
+     "{{cite:study005,study008,study024,study132}}"
+    ]
+   },
+   {
+    "group": "",
+    "cells": [
+     "Instructional outcome",
+     "{{cite:chungPersonalizedTutors,study043,nye2018,robotShort,study053,study093,knowledgeMonitoring,ruffleRiley}}"
+    ]
+   },
+   {
+    "group": "",
+    "cells": [
+     "Question a: can the observations tell competing accounts of knowledge apart?",
+     "{{cite:delaTorreQ,chenQmatrix,xuIdentifiability,liIDCDM,beckChangIdentifiability,doroudiIdentifiability,cenLFA,cuiClassification}}"
+    ]
+   },
+   {
+    "group": "",
+    "cells": [
+     "Question b: do the estimates keep their intended meaning?",
+     "{{cite:ruppTemplinQ,rollinson2015,doroudiIdentifiability,glasCalibration}}"
+    ]
+   },
+   {
+    "group": "",
+    "cells": [
+     "Question c: does the inference account for the conditions of observation?",
+     "{{cite:beckHelp,fengAssistance}}"
+    ]
+   }
+  ],
+  "number": "",
+  "file": "table-examples-of-each-check"
+ }
+}

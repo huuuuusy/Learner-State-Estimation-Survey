@@ -1,0 +1,26 @@
+name: Suggest a dataset, benchmark, or tool
+description: A resource for resources/
+labels: [suggestion, resource]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Name
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Official page
+    validations:
+      required: true
+  - type: textarea
+    id: records
+    attributes:
+      label: What it records
+      description: Responses, help, teaching between responses, time, who chose the items, labels, and so on
+  - type: textarea
+    id: limits
+    attributes:
+      label: Limits
+      description: What it cannot show, from its documentation

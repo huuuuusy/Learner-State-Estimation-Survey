@@ -1,0 +1,5 @@
+row,study,key,estimate_from,outside_measure,measure,value,sample,source_location,note
+paper exam,Sahin and Gelbal (2020),study036,multidimensional adaptive test (general trait score),paper-and-pencil proficiency exam taken one month earlier,correlation across learners,.77,32 students,Section 3.2,
+midterm,Choi and McClenen (2020),study069,adaptive formative assessment (estimated ability),midterm exam sum score,correlation across learners,.81 to .83,120 students,"Section 4.3.2, Table 4",two stopping rules; sample size from Section 3.4; Figure 6 shows about 0.8
+final exam,Choi and McClenen (2020),study069,adaptive formative assessment (estimated ability),final exam sum score,correlation across learners,.67 to .69,120 students,"Section 4.3.2, Table 4",two stopping rules; sample size from Section 3.4; Figure 6 shows about 0.7
+tests,"Südkamp, Kaiser, and Möller (2012)",sudkampTeacherJudgment,teachers' judgments of achievement,standardized achievement test,mean effect size (correlation),.63,75 studies,Abstract,meta-analysis

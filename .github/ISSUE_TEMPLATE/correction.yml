@@ -1,0 +1,17 @@
+name: Report an error
+description: A wrong value, broken link, or misattribution
+labels: [correction]
+body:
+  - type: input
+    id: where
+    attributes:
+      label: Where
+      description: File and row, or page and section
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What is wrong, and the source that shows it
+    validations:
+      required: true

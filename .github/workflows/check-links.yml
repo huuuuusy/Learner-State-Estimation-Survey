@@ -1,0 +1,27 @@
+name: Check links
+
+# Weekly and on every push: every link in the pages (papers/, resources/, tables/, ... carry the URLs of data/ as links;
+# the CSV files themselves are not scanned, since a plain-text scan glues the next column onto each URL).
+# 503 is accepted because Springer and Nature answer automated requests with it although their DOIs resolve;
+# the DataShop hosts at CMU often time out from outside, so they are checked by hand.
+on:
+  schedule:
+    - cron: "41 4 * * 1"
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  links:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: lycheeverse/lychee-action@v2
+        with:
+          args: >-
+            --no-progress --max-concurrency 4 --timeout 30 --max-retries 2
+            --accept 200,202,203,206,403,418,429,503,999
+            --exclude "pslcdatashop\.web\.cmu\.edu" --exclude "act-r\.psy\.cmu\.edu"
+            "./**/*.md"
+          fail: true

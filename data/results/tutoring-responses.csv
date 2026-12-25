@@ -1,0 +1,7 @@
+row,study,key,measure,unit,low,high,sample,source_location,note
+GPT-4,Maurya et al. (2025),tutorEvaluation,responses that identify the learner's mistake,percent,94.27,94.27,192 dialogues,Table 3,"drawn with the next row as ""two LLMs"""
+Llama-3.1-405B,Maurya et al. (2025),tutorEvaluation,responses that identify the learner's mistake,percent,94.27,94.27,192 dialogues,Table 3,"drawn with the previous row as ""two LLMs"""
+expert tutors,Maurya et al. (2025),tutorEvaluation,responses that identify the learner's mistake,percent,76.04,76.04,192 dialogues,Table 3,responses written by expert tutors
+novice tutors,Maurya et al. (2025),tutorEvaluation,responses that identify the learner's mistake,percent,43.33,43.33,60 dialogues,Table 3,only the 60 dialogues from the Bridge dataset
+LLMs with human coders,Cohn et al. (2026),cohnAgreement,agreement on five failure modes in tutoring dialogue,Cohen's kappa,.524,.597,100 items,Abstract,preprint; range over three LLMs
+LLMs with one another,Cohn et al. (2026),cohnAgreement,agreement on five failure modes in tutoring dialogue,Cohen's kappa,.755,.781,100 items,Abstract,preprint; range over three pairs of LLMs

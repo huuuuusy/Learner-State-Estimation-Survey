@@ -1,0 +1,23 @@
+model,year,venue,assistments2015_auc,assistments2015_sd,eedi_auc,eedi_sd,source,in_figure_7,note
+DKT,2015,NeurIPS,0.7271,0.0005,0.7689,0.0002,"pyKT Tables 2, 8, 10",yes,
+DKVMN,2017,WWW,0.7227,0.0004,0.7673,0.0004,"pyKT Tables 2, 8, 10",yes,
+DKT+,2018,L@S,0.7285,0.0006,0.7696,0.0002,"pyKT Tables 2, 8, 10",yes,
+DKT-F,2019,WWW,,,0.7733,0.0003,"pyKT Tables 2, 8, 10",yes,ASSISTments 2015 marked not applicable in pyKT
+KQN,2019,LAK,0.7254,0.0004,0.7684,0.0003,"pyKT Tables 2, 8, 10",yes,
+GKT,2019,IEEE/WIC/ACM WI,0.7258,0.0012,0.7689,0.0024,"pyKT Tables 2, 8, 10",yes,
+SAKT,2019,EDM,0.7114,0.0003,0.7517,0.0005,"pyKT Tables 2, 8, 10",yes,
+DeepIRT,2019,EDM,,,0.7672,0.0006,QIKT Table 2,yes,ASSISTments 2015 not reported
+SAINT,2020,L@S,0.7026,0.0011,0.7873,0.0007,"pyKT Tables 2, 8, 10",yes,
+AKT,2020,KDD,0.7281,0.0004,0.8033,0.0003,"pyKT Tables 2, 8, 10",yes,
+qDKT,2020,EDM,,,0.7995,0.0008,QIKT Table 2,yes,ASSISTments 2015 not reported
+DKT-IRT,2021,,,,0.7695,0.0004,QIKT Table 2,no,as cited by QIKT; ASSISTments 2015 not reported
+ATKT,2021,ACM MM,0.7245,0.0007,0.7665,0.0001,"pyKT Tables 2, 8, 10",yes,corrected implementation (the original used future labels)
+HawkesKT,2021,WSDM,,,0.7767,0.0010,sparseKT Table 1,yes,ASSISTments 2015 not applicable: needs question and KC IDs
+LPKT,2021,KDD,,,0.8035,0.0003,simpleKT Table 2,yes,ASSISTments 2015 not applicable
+IEKT,2021,SIGIR,,,0.8045,0.0002,simpleKT Table 2,yes,ASSISTments 2015 not applicable: needs question and KC IDs
+simpleKT,2023,ICLR,0.7248,0.0005,0.8035,0.0000,simpleKT Table 2,yes,
+AT-DKT,2023,WWW,,,0.7816,0.0002,AT-DKT Table 2,yes,ASSISTments 2015 not reported
+QIKT,2023,AAAI,,,0.8044,0.0005,QIKT Table 2,yes,ASSISTments 2015 not reported
+sparseKT-soft,2023,SIGIR,0.7219,0.0006,0.7994,0.0005,sparseKT Table 1,yes,
+sparseKT-topK,2023,SIGIR,0.7203,0.0005,0.7997,0.0005,sparseKT Table 1,no,
+Q-MCKT,2025,TKDD,,,0.8035,0.0004,Q-MCKT Table 2,no,ASSISTments 2015 not reported

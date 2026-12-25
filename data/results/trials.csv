@@ -1,0 +1,9 @@
+row,study,key,outcome,unit,estimate,low,high,interval,comparison,note
+Nigeria chatbot,De Simone et al. (2025),desimoneNigeria,unassisted test,standard deviations,0.31,0.18,0.44,approximated from the reported standard error,no program,working paper; the design cannot separate chatbot use from additional study time
+estimate-based sequencing,Chung et al. (2026),chungPersonalizedTutors,unassisted test,standard deviations,0.156,0.02,0.30,approximated from the reported standard error,the same chat tutor with a fixed sequence,preprint
+"GPT-4, no safeguards",Bastani et al. (2025),bastaniGuardrails,unassisted test,standard deviations,-0.19,-0.35,-0.04,approximated; converted with the control group's standard deviation,textbook,
+GPT-4 with safeguards,Bastani et al. (2025),bastaniGuardrails,unassisted test,standard deviations,-0.01,-0.11,0.08,approximated; converted with the control group's standard deviation,textbook,
+"Gemini, Star Maths",LearnLM Team and Eedi (2026),learnlmEedi2026,"Star Maths, externally scored standardized test",standard deviations,0.02,-0.12,0.16,credible interval,standard remediation,technical report; the arm given the student's past work
+"GPT-4 tutor, physics",Kestin et al. (2025),kestinAITutoring,post-test,standard deviations,0.63,0.73,1.3,"range of quantile-regression estimates, not an interval",in-class active learning,whether the tutor was available during the post-test is not stated
+Tutor CoPilot,Wang et al. (2024),wangTutorCoPilot,mastery in session,percentage points,4.0,1.1,6.9,approximated from the reported standard error,human tutors without the AI aid,working paper
+"LearnLM, supervised",LearnLM Team and Eedi (2025),learnlmEediRCT,mastery in the next unit,percentage points,5.5,-1.4,12.4,credible interval,human tutors,preprint
